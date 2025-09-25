@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="839.0" prefWidth="1149.0" style="-fx-background-color: #D5E7F2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+  <columnConstraints>
+    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="488.0" minWidth="10.0" prefWidth="235.0" />
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="923.0" minWidth="10.0" prefWidth="914.0" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints maxHeight="422.0" minHeight="10.0" prefHeight="125.0" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="729.0" minHeight="10.0" prefHeight="714.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <ImageView fitHeight="130.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../images/logo.png" />
+         </image></ImageView>
+      <Button fx:id="quitter" mnemonicParsing="false" onAction="#BtnQuitterQuiSIdentifieCommeUnBoutonRetour" prefHeight="48.0" prefWidth="163.0" style="-fx-background-color: transparent;" GridPane.rowIndex="1">
+         <graphic>
+            <HBox alignment="CENTER" prefHeight="40.0" prefWidth="114.0">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../images/maison.png" />
+                     </image></ImageView>
+                  <Label fx:id="Quitter" onMouseClicked="#BtnQuitterQuiSIdentifieCommeUnBoutonRetour" prefHeight="31.0" prefWidth="74.0" text="Accueil">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                     <padding>
+                        <Insets left="10.0" />
+                     </padding>
+                  </Label>
+               </children>
+            </HBox>
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="100.0" GridPane.columnIndex="1">
+         <children>
+            <Button fx:id="edt" mnemonicParsing="false" onAction="#BtnEmploieduTemp" prefHeight="48.0" prefWidth="165.0" style="-fx-background-color: transparent; -fx-border-color: grey;">
+               <graphic>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="178.0">
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Emploi du">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font></Label>
+                              <Label text="temps">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../../../images/EDT.png" />
+                           </image></ImageView>
+                     </children>
+                  </HBox>
+               </graphic>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button fx:id="vosjeux" mnemonicParsing="false" onAction="#BtnJeux" prefHeight="51.0" prefWidth="153.0" style="-fx-background-color: transparent; -fx-border-color: grey;">
+               <graphic>
+                  <HBox alignment="CENTER" prefHeight="63.0" prefWidth="91.0">
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Vos jeux">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../../../images/dice-removebg-preview.png" />
+                           </image></ImageView>
+                     </children>
+                  </HBox>
+               </graphic>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </HBox>
+      <VBox prefHeight="200.0" prefWidth="100.0" style="-fx-background-color: white;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="30.0">
+                     <children>
+                        <Label fx:id="nomtournoi" lineSpacing="20.0" text="Nom Tournoi  ">
+                           <padding>
+                              <Insets right="50.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Date :" />
+                        <Label fx:id="date" text="JJ/MM/AAAA" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="90.0">
+                     <children>
+                        <Button fx:id="classement" mnemonicParsing="false" onAction="#BtnClassementPrecis" style="-fx-background-color: blue;" text="Classement" textFill="WHITE">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="30.0">
+                     <children>
+                        <Label fx:id="nomtournoi1" lineSpacing="20.0" text="Nom Tournoi  ">
+                           <padding>
+                              <Insets right="50.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Date :" />
+                        <Label fx:id="date1" text="JJ/MM/AAAA" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="90.0">
+                     <children>
+                        <Button fx:id="classement2" mnemonicParsing="false" onAction="#BtnClassementPrecis" style="-fx-background-color: blue;" text="Classement" textFill="WHITE">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="30.0">
+                     <children>
+                        <Label fx:id="nomtournoi11" lineSpacing="20.0" text="Nom Tournoi  ">
+                           <padding>
+                              <Insets right="50.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Date :" />
+                        <Label fx:id="date11" text="JJ/MM/AAAA" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="90.0">
+                     <children>
+                        <Button fx:id="classement3" mnemonicParsing="false" onAction="#BtnClassementPrecis" style="-fx-background-color: blue;" text="Classement" textFill="WHITE">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <HBox alignment="BOTTOM_RIGHT" prefHeight="75.0" prefWidth="661.0">
+               <children>
+                  <Button fx:id="avant" mnemonicParsing="false" style="-fx-background-color: transparent;" text="&lt;|">
+                     <HBox.margin>
+                        <Insets bottom="10.0" />
+                     </HBox.margin>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <Button mnemonicParsing="false" style="-fx-background-color: transparent;" text="|&gt;">
+                     <HBox.margin>
+                        <Insets bottom="10.0" right="10.0" />
+                     </HBox.margin>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</GridPane>

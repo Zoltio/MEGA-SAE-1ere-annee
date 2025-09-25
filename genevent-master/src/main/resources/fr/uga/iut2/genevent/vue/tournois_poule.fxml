@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="726.0" prefWidth="1149.0" style="-fx-background-color: #D5E7F2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <columnConstraints>
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="488.0" minWidth="10.0" prefWidth="162.0" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="987.0" minWidth="10.0" prefWidth="987.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints maxHeight="422.0" minHeight="10.0" prefHeight="121.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="730.0" minHeight="10.0" prefHeight="605.0" vgrow="SOMETIMES" />
+   </rowConstraints>
+   <children>
+      <ImageView fitHeight="171.0" fitWidth="195.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../images/logo.png" />
+         </image></ImageView>
+      <Button fx:id="quitter" mnemonicParsing="false" prefHeight="44.0" prefWidth="121.0" style="-fx-background-color: transparent; -fx-cursor: hand;" GridPane.rowIndex="1">
+         <graphic>
+            <HBox alignment="CENTER" prefHeight="63.0" prefWidth="91.0">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../images/maison.png" />
+                     </image></ImageView>
+                  <Label text="Accueil">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <HBox alignment="CENTER" prefHeight="123.0" prefWidth="708.0" spacing="100.0" GridPane.columnIndex="1">
+         <children>
+            <Button fx:id="edt" mnemonicParsing="false" prefHeight="48.0" prefWidth="165.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-border-color: grey;">
+               <graphic>
+                  <HBox alignment="CENTER" prefHeight="46.0" prefWidth="178.0">
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Emploi ">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label text="du temps">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../../../images/EDT.png" />
+                           </image></ImageView>
+                     </children>
+                  </HBox>
+               </graphic>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button fx:id="vosjeux" mnemonicParsing="false" prefHeight="46.0" prefWidth="179.0" style="-fx-background-color: transparent; -fx-border-color: grey; -fx-cursor: ha,d;">
+               <graphic>
+                  <HBox alignment="CENTER" prefHeight="63.0" prefWidth="91.0">
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Vos jeux">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font></Label>
+                           </children>
+                        </VBox>
+                        <ImageView fitHeight="40.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../../../images/dice-removebg-preview.png" />
+                           </image></ImageView>
+                     </children>
+                  </HBox>
+               </graphic>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </HBox>
+      <VBox prefHeight="688.0" prefWidth="987.0" style="-fx-background-color: white;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="291.0" prefWidth="987.0" style="-fx-background-color: white;">
+               <children>
+                  <Label text="Poule A" />
+                  <GridPane prefHeight="386.0" prefWidth="565.0">
+                     <columnConstraints>
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                     </columnConstraints>
+                     <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                     </rowConstraints>
+                     <children>
+                        <Label text="Nom" />
+                        <Label text="Victoire" GridPane.columnIndex="6" />
+                        <Label text="Place" GridPane.columnIndex="7" />
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="3" GridPane.rowIndex="3">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="4" GridPane.rowIndex="4">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="5" GridPane.rowIndex="5">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Button fx:id="joueur1P" mnemonicParsing="false" text="Joueur 1" GridPane.columnIndex="1">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur2P" mnemonicParsing="false" text="Joueur 2" GridPane.columnIndex="2">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur3P" mnemonicParsing="false" text="Joueur3" GridPane.columnIndex="3">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joeur4P" mnemonicParsing="false" text="Joueur 4" GridPane.columnIndex="4">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur5P" mnemonicParsing="false" text="Joueur 5" GridPane.columnIndex="5">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Label fx:id="vj12PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="nbv1" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="1" />
+                        <Label fx:id="p1" text="place" GridPane.columnIndex="7" GridPane.rowIndex="1" />
+                        <Label fx:id="nbv2" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="2" />
+                        <Label fx:id="nbv4" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="4" />
+                        <Label fx:id="nbv3" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="3" />
+                        <Label fx:id="nbv5" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="5" />
+                        <Label fx:id="p2" text="place" GridPane.columnIndex="7" GridPane.rowIndex="2" />
+                        <Label fx:id="p3" text="place" GridPane.columnIndex="7" GridPane.rowIndex="3" />
+                        <Label fx:id="p4" text="place" GridPane.columnIndex="7" GridPane.rowIndex="4" />
+                        <Label fx:id="p5" text="place" GridPane.columnIndex="7" GridPane.rowIndex="5" />
+                        <Button fx:id="joueur1P" mnemonicParsing="false" text="Joueur 1" GridPane.rowIndex="1">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur2P" mnemonicParsing="false" text="Joueur 2" GridPane.rowIndex="2">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur3P" mnemonicParsing="false" text="Joueur3" GridPane.rowIndex="3">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joeur4P" mnemonicParsing="false" text="Joueur 4" GridPane.rowIndex="4">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur5P" mnemonicParsing="false" text="Joueur 5" GridPane.rowIndex="5">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Label fx:id="vj13PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj14PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj15PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj12PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj13PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj14PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj15PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj23PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj24PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj25PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj32PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj34PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj35PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj42PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj43PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj45PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj52PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj53PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj54PA" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                  </GridPane>
+               </children>
+            </VBox>
+            <VBox alignment="TOP_CENTER" prefHeight="291.0" prefWidth="987.0">
+               <children>
+                  <Label text="Poule B" />
+                  <GridPane prefHeight="386.0" prefWidth="565.0">
+                     <columnConstraints>
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                     </columnConstraints>
+                     <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                     </rowConstraints>
+                     <children>
+                        <Label text="Nom" />
+                        <Label text="Victoire" GridPane.columnIndex="6" />
+                        <Label text="Place" GridPane.columnIndex="7" />
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="3" GridPane.rowIndex="3">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="4" GridPane.rowIndex="4">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: black;" GridPane.columnIndex="5" GridPane.rowIndex="5">
+                           <cursor>
+                              <Cursor fx:constant="DEFAULT" />
+                           </cursor>
+                        </Pane>
+                        <Button fx:id="joueur1PB" mnemonicParsing="false" text="Joueur 1" GridPane.columnIndex="1">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur2PB" mnemonicParsing="false" text="Joueur 2" GridPane.columnIndex="2">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur3PB" mnemonicParsing="false" text="Joueur3" GridPane.columnIndex="3">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joeur4PB" mnemonicParsing="false" text="Joueur 4" GridPane.columnIndex="4">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="Joueur5PB" mnemonicParsing="false" text="Joueur 5" GridPane.columnIndex="5">
+                           <GridPane.margin>
+                              <Insets left="25.0" />
+                           </GridPane.margin>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Label fx:id="vj12PB" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="nbv11" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="1" />
+                        <Label fx:id="p11" text="place" GridPane.columnIndex="7" GridPane.rowIndex="1" />
+                        <Label fx:id="nbv21" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="2" />
+                        <Label fx:id="nbv41" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="4" />
+                        <Label fx:id="nbv31" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="3" />
+                        <Label fx:id="nbv51" text="nb victoire" GridPane.columnIndex="6" GridPane.rowIndex="5" />
+                        <Label fx:id="p21" text="place" GridPane.columnIndex="7" GridPane.rowIndex="2" />
+                        <Label fx:id="p31" text="place" GridPane.columnIndex="7" GridPane.rowIndex="3" />
+                        <Label fx:id="p41" text="place" GridPane.columnIndex="7" GridPane.rowIndex="4" />
+                        <Label fx:id="p51" text="place" GridPane.columnIndex="7" GridPane.rowIndex="5" />
+                        <Button fx:id="joueur1PB" mnemonicParsing="false" text="Joueur 1" GridPane.rowIndex="1">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur2PB" mnemonicParsing="false" text="Joueur 2" GridPane.rowIndex="2">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur3PB" mnemonicParsing="false" text="Joueur3" GridPane.rowIndex="3">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joeur4PB" mnemonicParsing="false" text="Joueur 4" GridPane.rowIndex="4">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="Joueur5PB" mnemonicParsing="false" text="Joueur 5" GridPane.rowIndex="5">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Label fx:id="vj13PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj14PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj15PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj12PA11" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj13PA11" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj14PA11" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj15PA11" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj23PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj24PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj25PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj32PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj34PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj35PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj42PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj43PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj45PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="5" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj52PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj53PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                        <Label fx:id="vj54PA1" text="V ou D" textAlignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="5">
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                  </GridPane>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="77.0" prefWidth="965.0" spacing="100.0" />
+                        <HBox alignment="CENTER" prefHeight="77.0" prefWidth="266.0">
+                           <children>
+                              <Button fx:id="precedent" mnemonicParsing="false" style="-fx-background-color: transparent; -fx-cursor: hand;" text="&lt;|">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></Button>
+                              <Button fx:id="apres" mnemonicParsing="false" style="-fx-background-color: transparent; -fx-cursor: hand;" text="|&gt;">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</GridPane>

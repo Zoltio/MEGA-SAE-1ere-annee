@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="839.0" prefWidth="1149.0" style="-fx-background-color: #D5E7F2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <columnConstraints>
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="488.0" minWidth="10.0" prefWidth="235.0" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="987.0" minWidth="10.0" prefWidth="914.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints maxHeight="422.0" minHeight="10.0" prefHeight="125.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="730.0" minHeight="10.0" prefHeight="714.0" vgrow="SOMETIMES" />
+   </rowConstraints>
+   <children>
+      <ImageView fitHeight="130.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../images/logo.png" />
+         </image></ImageView>
+      <Button fx:id="quitter" mnemonicParsing="false" onAction="#BtnQuitterQuiSIdentifieCommeUnBoutonRetour" prefHeight="44.0" prefWidth="121.0" style="-fx-background-color: transparent; -fx-cursor: hand;" GridPane.rowIndex="1">
+         <graphic>
+            <HBox alignment="CENTER" prefHeight="63.0" prefWidth="91.0">
+               <children>
+                  <ImageView fitHeight="32.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../images/maison.png" />
+                     </image></ImageView>
+                  <Label prefHeight="32.0" prefWidth="60.0" text="Accueil">
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="15.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <HBox alignment="CENTER" prefHeight="123.0" prefWidth="708.0" spacing="100.0" GridPane.columnIndex="1" />
+      <VBox prefHeight="630.0" prefWidth="914.0" style="-fx-background-color: white;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <children>
+            <VBox prefHeight="110.0" prefWidth="914.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="80.0" prefWidth="914.0" text="Type de Tournoi : &quot;Arbre&quot;">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox prefHeight="103.0" prefWidth="914.0">
+               <children>
+                  <HBox prefHeight="49.0" prefWidth="166.0">
+                     <children>
+                        <HBox prefHeight="48.0" prefWidth="510.0">
+                           <children>
+                              <Label text="Nom Jeu : ">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="100.0" />
+                                 </HBox.margin>
+                              </Label>
+                              <TextField fx:id="NomJeu" editable="false" promptText="Nom" />
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="48.0" prefWidth="491.0">
+                           <children>
+                              <Label text="Date : ">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="tfdate" editable="false" promptText="JJ/MM/AAAA" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <GridPane prefHeight="621.0" prefWidth="476.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J1" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ1" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J2" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ2" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V1" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V2" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J3" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ3" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J4" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ4" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V3" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V4" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J5" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ5" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J6" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ6" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V5" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V6" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J7" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ7" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J8" mnemonicParsing="false" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ8" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V7" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V8" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" GridPane.columnIndex="1">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J11" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ11" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J12" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ12" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V11" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V12" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J13" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ13" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J14" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ14" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V13" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V14" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" GridPane.columnIndex="2">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <GridPane prefHeight="109.0" prefWidth="245.0">
+                                 <columnConstraints>
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="385.0" minWidth="10.0" prefWidth="117.0" />
+                                    <ColumnConstraints hgrow="SOMETIMES" maxWidth="238.0" minWidth="10.0" prefWidth="38.0" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                                 <children>
+                                    <Button fx:id="J21" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ21" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="J22" mnemonicParsing="false" onAction="#BtnJoueur" prefHeight="50.0" prefWidth="117.0" textAlignment="CENTER" GridPane.rowIndex="1">
+                                       <GridPane.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </GridPane.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                       <graphic>
+                                          <Label fx:id="LJ22" text="" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="V21" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" />
+                                    <Button fx:id="V22" mnemonicParsing="false" text="V/D" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                 </children>
+                              </GridPane>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <Label prefWidth="89.0" text="___&#10;&#10;&#10;&#10;">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </GridPane>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="77.0" prefWidth="965.0" spacing="100.0">
+                     <children>
+                        <Button fx:id="valider" mnemonicParsing="false" onAction="#BtnValiderTournois" text="Valider" />
+                     </children></HBox>
+                  <HBox alignment="CENTER" prefHeight="77.0" prefWidth="266.0" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</GridPane>
